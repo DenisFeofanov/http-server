@@ -1,0 +1,9 @@
+{
+  "name": "http-server",
+  "version": "1.0.0",
+  "description": "Simple HTTP server that responds with hello world",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
